@@ -1,24 +1,30 @@
-# Hi, I'm Faith 👋
-
-I'm a **Computer Science student** transitioning into **Data Engineering** —
-with a strong foundation in data analysis and a growing focus on building
-the systems that power it.
+# Hi, I'm Faith Okewale👋
+I'm a **Computer Science student** and **Python Developer**, currently working as a
+**Data Science & Machine Learning Intern** — building backend systems and
+data-driven applications that turn raw data into something usable.
 
 ---
 
 ## 🚀 What I Do
+- Build and maintain backend systems in Python
+- Develop and evaluate machine learning models
 - Uncover insights through data analysis
 - Write efficient SQL queries and manage relational databases
-- Build data-driven applications with Python
 - Design and explore ETL processes and data pipelines
 
 ---
 
 ## 🛠️ Tech Stack
 - **Languages:** Python, SQL
+- **ML / Data Science:** Pandas, NumPy, Scikit-learn Requests, BeautifulSoup, Selenium.
 - **Databases:** MySQL, PostgreSQL
 - **Tools:** Streamlit, Git, VS Code, Jupyter Notebook
-- **Currently learning:** Data Engineering, Cloud (AWS & Azure)
+- **Backend: FastApi, Django.
+
+---
+
+## 💼 Current Role
+**Python Developer Intern** — Data Science, Machine Learning & Backend Systems
 
 ---
 
@@ -26,18 +32,19 @@ the systems that power it.
 - 📊 Data Analysis — Python & SQL
 - 🌐 Streamlit Data App
 - 🗄️ Database Design & Querying
+- 🎮 Gamezone Blog
 
-*(Browse my repositories to see )*
+
+*(Browse my repositories to see more)*
 
 ---
 
 ## 🎯 Current Goals
+- Deepen machine learning and backend engineering expertise
 - Build and deploy scalable data pipelines
-- Deepen cloud and data engineering expertise
-- Contribute to real-world data projects
+- Contribute to real-world ML and data systems
 
 ---
-
 ⭐️ *Always learning. Always building.*
 <!--
 **faithokewale/faithokewale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
